@@ -1,0 +1,35 @@
+[
+  {
+    "etablissement": "ESAIP, école d'ingénieurs",
+    "lieu": "Angers (49)",
+    "diplome": "Cycle ingénieur du numérique, majeure intelligence artificielle",
+    "debut": 2025,
+    "fin": null,
+    "description": null,
+    "cours": [
+      "IA : Machine learning, Deep learning, Data engineering et analyse, Algorithmes d'optimisation, Optimisation multicritère, Éthique et IA",
+      "Informatique : Back-end Java, Android, DevOps, Réseaux LAN/WAN, Gestion de projet agile"
+    ]
+  },
+  {
+    "etablissement": "Budapest University of Technology and Economics",
+    "lieu": "Budapest, Hongrie",
+    "diplome": "Erasmus en ingénierie numérique",
+    "debut": 2026,
+    "fin": 2026,
+    "description": null,
+    "cours": [
+      "IA : IA digne de confiance, Statistiques mathématiques",
+      "Informatique : Architectures des ordinateurs, Communications V2X, Technologie des équipements informatiques"
+    ]
+  },
+  {
+    "etablissement": "ESAIP, école d'ingénieurs",
+    "lieu": "Angers (49)",
+    "diplome": "Classe préparatoire intégrée",
+    "debut": 2023,
+    "fin": 2025,
+    "description": null,
+    "cours": []
+  }
+]

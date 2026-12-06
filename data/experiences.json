@@ -1,0 +1,85 @@
+[
+  {
+    "titre": "Équipier polyvalent",
+    "organisation": "Normal, Atoll Beaucouzé",
+    "lieu": "Beaucouzé (49)",
+    "dates": "2023 – 2026",
+    "type": "pro",
+    "contexte": "Commerce de détail, contrat étudiant",
+    "missions": [
+      "Gestion de l'équipe lors des ouvertures et fermetures du magasin",
+      "Ouverture et fermeture des caisses, encaissement",
+      "Service client, réassort des stocks, présentation du magasin"
+    ],
+    "competences": [
+      "Gestion d'équipe",
+      "Organisation et priorisation",
+      "Esprit d'équipe"
+    ],
+    "lienMetier": "Gérer l'équipe aux ouvertures et fermetures m'a appris à repérer les tâches à faire, à les classer par priorité et à répartir le travail entre les équipiers pour que le magasin soit prêt à temps. C'est la même démarche dans un projet d'IA : identifier ce qui compte le plus, organiser une équipe autour d'un objectif commun et ajuster selon les résultats. C'est aussi le principe d'un agent de reinforcement learning : choisir, à chaque étape, l'action qui le rapproche le plus de son objectif."
+  },
+  {
+    "titre": "Stagiaire en développement web",
+    "organisation": "CAF d'Angers",
+    "lieu": "Angers (49)",
+    "dates": "Janvier 2024",
+    "type": "pro",
+    "contexte": "Organisme de sécurité sociale",
+    "missions": [
+      "Application web de réservation de bureaux pour les employés",
+      "Prise en charge du projet de la conception à la programmation",
+      "Développement en PHP avec le framework Symfony"
+    ],
+    "competences": [
+      "PHP",
+      "Symfony",
+      "HTML/CSS",
+      "Autonomie",
+      "Gestion de projet agile"
+    ],
+    "lienMetier": "Concevoir une application à partir d'un besoin, c'est formaliser un problème avant de le résoudre : en reinforcement learning, c'est l'étape où l'on définit les états, les actions et la récompense."
+  },
+  {
+    "titre": "Agent municipal saisonnier",
+    "organisation": "Mairie de Sarrigné",
+    "lieu": "Sarrigné (49)",
+    "dates": "Été 2022",
+    "type": "pro",
+    "contexte": null,
+    "missions": [
+      "Entretien des espaces verts et des installations municipales, petites réparations"
+    ],
+    "competences": [],
+    "lienMetier": null
+  },
+  {
+    "titre": "Ouvrier agricole saisonnier",
+    "organisation": "Entreprise Tranchant Sébastien",
+    "lieu": "Maine-et-Loire (49)",
+    "dates": "Juillet 2021",
+    "type": "pro",
+    "contexte": null,
+    "missions": [
+      "Écimage du maïs avant la récolte"
+    ],
+    "competences": [],
+    "lienMetier": null
+  },
+  {
+    "titre": "Bénévole",
+    "organisation": "Accessibilité Numérique pour Tous, CCAS de Saint-Barthélemy-d'Anjou",
+    "lieu": "Saint-Barthélemy-d'Anjou (49)",
+    "dates": null,
+    "type": "bénévolat",
+    "contexte": "Accompagnement des personnes âgées au numérique",
+    "missions": [
+      "Assistance technique",
+      "Écoute",
+      "Pédagogie"
+    ],
+    "competences": [
+      "Écoute et pédagogie"
+    ],
+    "lienMetier": "Expliquer le numérique à des non-spécialistes prépare à expliquer le comportement d'un modèle d'IA, un enjeu de l'IA digne de confiance."
+  }
+]

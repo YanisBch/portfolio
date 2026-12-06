@@ -1,0 +1,13 @@
+[
+  { "name": "Piano", "description": null, "evidence": [
+    { "type": "projet", "source": "Piano Transcriber", "detail": "transcription automatique piano → MIDI" }
+  ] },
+  { "name": "Musique", "description": null, "evidence": [
+    { "type": "projet", "source": "Piano Transcriber", "detail": "entraîné sur environ 80 h d'enregistrements de piano (MAESTRO)" }
+  ] },
+  { "name": "Cinéma", "description": null, "evidence": [] },
+  { "name": "Voyages", "description": null, "evidence": [
+    { "type": "formation", "source": "Erasmus à la Budapest University of Technology and Economics", "detail": "semestre en Hongrie (2026)" }
+  ] },
+  { "name": "Escalade", "description": null, "evidence": [] }
+]

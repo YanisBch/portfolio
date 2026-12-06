@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mon bureau · Portfolio</title>
+  <meta name="description" content="Portfolio interactif : un bureau en 3D dont chaque objet ouvre une section (bio, parcours, compétences, projets, expériences, projet professionnel, contact).">
+  <meta name="theme-color" content="#f3ece2">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23f3ece2'/%3E%3Crect x='6' y='14' width='20' height='4' rx='1' fill='%23c08a5b'/%3E%3Ccircle cx='16' cy='10' r='4' fill='%23d9734e'/%3E%3C/svg%3E">
+</head>
+<body>
+  <a class="skip" href="#nav">Aller au menu des sections</a>
+
+  <canvas id="scene" tabindex="-1" role="img" aria-label="Bureau en 3D. Chaque objet ouvre une section du portfolio ; le menu donne accès aux mêmes sections."></canvas>
+
+  <p class="hint" id="hint" role="note"></p>
+
+  <nav id="nav" aria-label="Sections du bureau">
+    <p class="nav-title">Explorer le bureau</p>
+    <ul></ul>
+  </nav>
+
+  <div id="tooltip" hidden></div>
+
+  <aside id="panel" role="dialog" aria-modal="false" aria-labelledby="panel-title" hidden>
+    <div class="panel-head">
+      <button type="button" class="back" data-back>← Retour au bureau <kbd>Échap</kbd></button>
+      <p class="panel-eyebrow"></p>
+      <h2 id="panel-title" tabindex="-1"></h2>
+    </div>
+    <div class="panel-body"></div>
+  </aside>
+
+  <main id="fallback" hidden></main>
+
+  <p class="credit" id="credit">Site réalisé avec l'aide d'une intelligence artificielle</p>
+
+  <noscript><p class="noscript">Ce portfolio nécessite JavaScript.</p></noscript>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

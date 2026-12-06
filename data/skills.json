@@ -1,0 +1,103 @@
+[
+  { "name": "Python", "category": "Intelligence artificielle", "evidence": [
+    { "type": "projet", "source": "Piano Transcriber", "detail": "pipeline audio → MIDI" },
+    { "type": "projet", "source": "StudyHelper", "detail": "assistant RAG" }
+  ] },
+  { "name": "PyTorch", "category": "Intelligence artificielle", "evidence": [
+    { "type": "projet", "source": "Piano Transcriber", "detail": "réseau convolutif 2D multi-label (88 touches)" }
+  ] },
+  { "name": "Librosa", "category": "Intelligence artificielle", "evidence": [
+    { "type": "projet", "source": "Piano Transcriber", "detail": "spectrogrammes CQT" }
+  ] },
+  { "name": "ChromaDB", "category": "Intelligence artificielle", "evidence": [
+    { "type": "projet", "source": "StudyHelper", "detail": "indexation vectorielle des fragments de PDF" }
+  ] },
+  { "name": "LangChain", "category": "Intelligence artificielle", "evidence": [
+    { "type": "projet", "source": "StudyHelper", "detail": "chaîne RAG" }
+  ] },
+  { "name": "API LLM", "category": "Intelligence artificielle", "evidence": [
+    { "type": "projet", "source": "StudyHelper", "detail": "réponses générées par Gemini 2.5 Pro" }
+  ] },
+
+  { "name": "Machine learning", "category": "Connaissances (cours)", "evidence": [
+    { "type": "cours", "source": "ESAIP, cycle ingénieur", "detail": "Machine learning" }
+  ] },
+  { "name": "Deep learning", "category": "Connaissances (cours)", "evidence": [
+    { "type": "cours", "source": "ESAIP, cycle ingénieur", "detail": "Deep learning" },
+    { "type": "projet", "source": "Piano Transcriber", "detail": "entraînement sur environ 80 h de MAESTRO" }
+  ] },
+  { "name": "Data engineering et analyse", "category": "Connaissances (cours)", "evidence": [
+    { "type": "cours", "source": "ESAIP, cycle ingénieur", "detail": "Data engineering et analyse" }
+  ] },
+  { "name": "Algorithmes d'optimisation", "category": "Connaissances (cours)", "evidence": [
+    { "type": "cours", "source": "ESAIP, cycle ingénieur", "detail": "Algorithmes d'optimisation, Optimisation multicritère" }
+  ] },
+  { "name": "Statistiques mathématiques", "category": "Connaissances (cours)", "evidence": [
+    { "type": "cours", "source": "Budapest University of Technology and Economics", "detail": "Statistiques mathématiques" }
+  ] },
+  { "name": "Éthique et IA digne de confiance", "category": "Connaissances (cours)", "evidence": [
+    { "type": "cours", "source": "ESAIP, cycle ingénieur", "detail": "Éthique et IA" },
+    { "type": "cours", "source": "Budapest University of Technology and Economics", "detail": "IA digne de confiance" }
+  ] },
+
+  { "name": "Java", "category": "Développement logiciel", "evidence": [
+    { "type": "cours", "source": "ESAIP, cycle ingénieur", "detail": "Back-end Java" },
+    { "type": "projet", "source": "ProgrammationBackEnd", "detail": "TP Hibernate, MariaDB, Flyway" }
+  ] },
+  { "name": "PostgreSQL", "category": "Développement logiciel", "evidence": [
+    { "type": "projet", "source": "ProgrammationBackEnd", "detail": "base PostgreSQL du module (README)" }
+  ] },
+  { "name": "PHP", "category": "Développement logiciel", "evidence": [
+    { "type": "expérience", "source": "Stage CAF d'Angers", "detail": "application web de réservation de bureaux" }
+  ] },
+  { "name": "Symfony", "category": "Développement logiciel", "evidence": [
+    { "type": "expérience", "source": "Stage CAF d'Angers", "detail": "développement avec le framework Symfony" }
+  ] },
+  { "name": "HTML/CSS", "category": "Développement logiciel", "evidence": [
+    { "type": "expérience", "source": "Stage CAF d'Angers", "detail": "application web" }
+  ] },
+  { "name": "Android, DevOps, Réseaux LAN/WAN", "category": "Développement logiciel", "evidence": [
+    { "type": "cours", "source": "ESAIP, cycle ingénieur", "detail": "Informatique" }
+  ] },
+  { "name": "Gestion de projet agile", "category": "Développement logiciel", "evidence": [
+    { "type": "cours", "source": "ESAIP, cycle ingénieur", "detail": "Gestion de projet agile" },
+    { "type": "expérience", "source": "Stage CAF d'Angers", "detail": "projet pris en charge de la conception à la programmation" }
+  ] },
+
+  { "name": "Git", "category": "Outils", "evidence": [
+    { "type": "projet", "source": "Dépôts GitHub publics", "detail": "piano-transcriber, ProgrammationBackEnd" }
+  ] },
+  { "name": "Google Colab", "category": "Outils", "evidence": [
+    { "type": "projet", "source": "Piano Transcriber", "detail": "entraînement sur GPU T4" }
+  ] },
+  { "name": "Linux", "category": "Outils", "evidence": [] },
+
+  { "name": "Rigueur", "category": "Savoir-être", "evidence": [
+    { "type": "projet", "source": "Piano Transcriber", "detail": "évaluation sur 211 morceaux, optimisation du seuil de décision" }
+  ] },
+  { "name": "Autonomie", "category": "Savoir-être", "evidence": [
+    { "type": "expérience", "source": "Stage CAF d'Angers", "detail": "prise en charge du projet de la conception à la programmation" }
+  ] },
+  { "name": "Esprit d'équipe", "category": "Savoir-être", "evidence": [
+    { "type": "expérience", "source": "Normal, Atoll Beaucouzé", "detail": "gestion de l'équipe lors des ouvertures et fermetures" }
+  ] },
+  { "name": "Organisation et priorisation", "category": "Savoir-être", "evidence": [
+    { "type": "expérience", "source": "Normal, Atoll Beaucouzé", "detail": "repérer et prioriser les tâches lors des ouvertures et fermetures du magasin" }
+  ] },
+  { "name": "Gestion d'équipe", "category": "Savoir-être", "evidence": [
+    { "type": "expérience", "source": "Normal, Atoll Beaucouzé", "detail": "gestion de l'équipe lors des ouvertures et fermetures pour que le magasin soit prêt à temps" }
+  ] },
+  { "name": "Adaptabilité", "category": "Savoir-être", "evidence": [
+    { "type": "formation", "source": "Erasmus à la Budapest University of Technology and Economics", "detail": "semestre à l'étranger" }
+  ] },
+  { "name": "Écoute et pédagogie", "category": "Savoir-être", "evidence": [
+    { "type": "bénévolat", "source": "Accessibilité Numérique pour Tous, CCAS de Saint-Barthélemy-d'Anjou", "detail": "accompagnement des personnes âgées au numérique" }
+  ] },
+
+  { "name": "Anglais (C1)", "category": "Langues", "evidence": [
+    { "type": "certification", "source": "TOEIC", "detail": "obtenu" },
+    { "type": "formation", "source": "Erasmus à la Budapest University of Technology and Economics", "detail": "semestre à l'étranger" },
+    { "type": "projet", "source": "Piano Transcriber", "detail": "documentation rédigée en anglais" }
+  ] },
+  { "name": "Espagnol (B2)", "category": "Langues", "evidence": [] }
+]

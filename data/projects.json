@@ -1,0 +1,37 @@
+[
+  {
+    "nom": "Piano Transcriber",
+    "annee": 2026,
+    "description": "Transcription automatique d'enregistrements de piano (.wav) en fichiers MIDI, formulée comme une classification multi-label image par image sur les 88 touches.",
+    "points": [
+      "Réseau convolutif 2D en classification multi-label (88 touches) sur spectrogrammes CQT",
+      "Entraînement sur environ 80 h du jeu de données MAESTRO (GPU T4, Google Colab)",
+      "Évaluation sur 211 morceaux, optimisation du seuil de décision (F1 de 38,9 %), export MIDI"
+    ],
+    "technologies": ["Python", "PyTorch", "Librosa", "pretty_midi", "Google Colab"],
+    "url": "https://github.com/YanisBch/piano-transcriber",
+    "source": "CV + dépôt GitHub public"
+  },
+  {
+    "nom": "StudyHelper",
+    "annee": 2025,
+    "description": "Assistant RAG de questions-réponses sur documents.",
+    "points": [
+      "Extraction et découpage de PDF en fragments de 1 000 caractères avec recouvrement",
+      "Indexation vectorielle avec des embeddings multilingues BAAI/bge-m3",
+      "Recherche sémantique, réponses générées par Gemini 2.5 Pro, interface Chainlit"
+    ],
+    "technologies": ["Python", "ChromaDB", "LangChain", "PyPDF2", "API Gemini", "Chainlit"],
+    "url": "https://github.com/YanisBch/RAG",
+    "source": "CV (dépôt non accessible publiquement au 04/12/2026)"
+  },
+  {
+    "nom": "ProgrammationBackEnd",
+    "annee": 2026,
+    "description": "Travaux pratiques du cours de programmation back-end Java : accès aux données avec Hibernate, MariaDB et Flyway.",
+    "points": [],
+    "technologies": ["Java", "Hibernate", "MariaDB", "Flyway"],
+    "url": "https://github.com/YanisBch/ProgrammationBackEnd",
+    "source": "Dépôt GitHub public"
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "objectif": "Devenir ingénieur en intelligence artificielle, spécialisé dans les modèles de reinforcement learning.",
+  "metier": {
+    "titre": "Ingénieur en reinforcement learning",
+    "description": "Conçoit des agents qui apprennent une stratégie de décision en interagissant avec un environnement, réel ou simulé : modélisation du problème (états, actions, récompenses), choix et entraînement des algorithmes, construction des simulateurs, évaluation de la robustesse des politiques apprises.",
+    "domaines": ["Robotique", "Véhicules autonomes", "Jeux et simulation", "Énergie et réseaux", "Logistique", "Alignement des LLM (RLHF)"]
+  },
+  "competencesRequises": [
+    { "name": "Probabilités, statistiques et optimisation", "evidence": [
+      { "type": "cours", "source": "Budapest University of Technology and Economics", "detail": "Statistiques mathématiques" },
+      { "type": "cours", "source": "ESAIP, cycle ingénieur", "detail": "Algorithmes d'optimisation, Optimisation multicritère" }
+    ] },
+    { "name": "Deep learning avec PyTorch", "evidence": [
+      { "type": "cours", "source": "ESAIP, cycle ingénieur", "detail": "Deep learning" },
+      { "type": "projet", "source": "Piano Transcriber", "detail": "CNN 2D entraîné sur environ 80 h d'audio" }
+    ] },
+    { "name": "Évaluation rigoureuse des modèles", "evidence": [
+      { "type": "projet", "source": "Piano Transcriber", "detail": "évaluation sur 211 morceaux, optimisation du seuil de décision" }
+    ] },
+    { "name": "Entraînement sur GPU", "evidence": [
+      { "type": "projet", "source": "Piano Transcriber", "detail": "GPU T4 sur Google Colab" }
+    ] },
+    { "name": "Processus de décision markoviens, équations de Bellman, Q-learning", "evidence": [] },
+    { "name": "Deep RL (DQN, PPO, SAC)", "evidence": [] },
+    { "name": "Environnements de simulation (Gymnasium, MuJoCo)", "evidence": [] },
+    { "name": "Ingénierie logicielle", "evidence": [
+      { "type": "cours", "source": "ESAIP, cycle ingénieur", "detail": "Back-end Java, DevOps" },
+      { "type": "expérience", "source": "Stage CAF d'Angers", "detail": "application web de la conception à la programmation" }
+    ] },
+    { "name": "Lecture d'articles scientifiques en anglais", "evidence": [
+      { "type": "formation", "source": "Erasmus à la Budapest University of Technology and Economics", "detail": "anglais C1" }
+    ] },
+    { "name": "IA responsable", "evidence": [
+      { "type": "cours", "source": "Budapest University of Technology and Economics", "detail": "IA digne de confiance" },
+      { "type": "cours", "source": "ESAIP, cycle ingénieur", "detail": "Éthique et IA" }
+    ] }
+  ],
+  "plan": []
+}
